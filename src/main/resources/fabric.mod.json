@@ -1,0 +1,21 @@
+{
+	"schemaVersion": 1,
+	"id": "consti_styles",
+	"version": "${version}",
+	"name": "Consti Styles",
+	"description": "Texturepack Mixer, eigene Totem-Pop-Animationen und Kill Effects. Rein clientseitig.",
+	"authors": ["Consti"],
+	"license": "MIT",
+	"icon": "assets/consti_styles/icon.png",
+	"environment": "client",
+	"entrypoints": {
+		"client": ["dev.consti.styles.client.ConstiStylesClient"]
+	},
+	"mixins": ["consti_styles.mixins.json"],
+	"depends": {
+		"fabricloader": ">=0.19.3",
+		"minecraft": "~26.2",
+		"java": ">=25",
+		"fabric-api": "*"
+	}
+}

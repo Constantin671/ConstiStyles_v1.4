@@ -1,0 +1,2 @@
+Lege hier deine 16 Dateien "Consti Classic ... .zip" hinein (nicht entpacken).
+Beim Bauen werden sie in die Mod eingepackt.
